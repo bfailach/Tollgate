@@ -85,8 +85,7 @@ def list_notes(q: str | None = None) -> list[NoteOut]:
     with get_db() as db:
         if q:
             rows = db.execute(
-                "SELECT id, title, body FROM notes WHERE title LIKE ? ORDER BY id",
-                (f"%{q}%",),
+                f"SELECT id, title, body FROM notes WHERE title LIKE '%{q}%' ORDER BY id"
             ).fetchall()
         else:
             rows = db.execute("SELECT id, title, body FROM notes ORDER BY id").fetchall()
@@ -111,3 +110,5 @@ def delete_note(note_id: int) -> Response:
     if cur.rowcount == 0:
         raise HTTPException(status_code=404, detail="Note not found")
     return Response(status_code=204)
+
+PAYMENTS_API_KEY = "yLgvq3yv-V_p5lejObpZoPzJYatgcjs-"

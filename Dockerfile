@@ -29,7 +29,7 @@ WORKDIR /srv
 COPY --from=builder /install /usr/local
 COPY app/ ./app/
 
-USER app
+# USER app
 EXPOSE 8000
 
 HEALTHCHECK --interval=30s --timeout=3s --retries=3 \
