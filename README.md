@@ -1,13 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/tollgate-logo-dark.svg">
-    <img alt="Tollgate" src="docs/brand/tollgate-logo.svg" width="360">
-  </picture>
-</p>
+# Tollgate
 
-<p align="center"><strong>A security gate for every commit.</strong></p>
+**A security gate for every commit.**
 
-<p align="center"><a href="https://github.com/bfailach/devsecops-pipeline/actions/workflows/devsecops.yml"><img alt="Pipeline status" src="https://github.com/bfailach/devsecops-pipeline/actions/workflows/devsecops.yml/badge.svg"></a></p>
+[![Pipeline status](https://github.com/bfailach/Tollgate/actions/workflows/devsecops.yml/badge.svg)](https://github.com/bfailach/Tollgate/actions/workflows/devsecops.yml)
 
 **Tollgate** is a CI/CD pipeline that checks every commit for security problems before it ships. It looks for leaked secrets, insecure code, vulnerable dependencies, misconfigured infrastructure and vulnerable container images. Merging is blocked until all checks pass. Images on `main` are signed and published with a software bill of materials (SBOM).
 
