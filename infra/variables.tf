@@ -13,5 +13,5 @@ variable "repo_name" {
 variable "github_repo" {
   description = "GitHub repository allowed to push, as owner/name"
   type        = string
-  default     = "bfailach/devsecops-pipelines"
+  default     = "bfailach/devsecops-pipeline"
 }

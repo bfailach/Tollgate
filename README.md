@@ -1,6 +1,6 @@
 # DevSecOps Pipeline
 
-![devsecops](https://github.com/bfailach/devsecops-pipelines/actions/workflows/devsecops.yml/badge.svg)
+![devsecops](https://github.com/bfailach/devsecops-pipeline/actions/workflows/devsecops.yml/badge.svg)
 
 A CI/CD pipeline that checks every commit for security problems before it ships. It looks for leaked secrets, insecure code, vulnerable dependencies, misconfigured infrastructure and vulnerable container images. Merging is blocked until all checks pass. Images on `main` are signed and published with a software bill of materials (SBOM).
 
