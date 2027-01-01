@@ -79,11 +79,3 @@ pip install pre-commit && pre-commit install   # same checks before every commit
 1. Push this repo to GitHub as a **public** repository. Code scanning is free on public repos.
 2. **Settings → Branches → Add rule** for `main`: require a pull request and require the status check **Security gate**.
 3. Optional AWS part: `cd infra && terraform init && terraform apply -var github_repo=<you>/<repo>`. The output gives you the role ARN.
-
-## What I learned
-
-<!-- Write this section yourself after building it. It's what interviewers read. Ideas:
-     - a finding that surprised you and how you fixed it
-     - how you handled a false positive (suppress with a reason, don't just disable the rule)
-     - why SHA pinning matters (trivy-action, March 2026)
-     - what you'd add next: DAST with OWASP ZAP, policy-as-code with OPA, signature verification at deploy time -->
